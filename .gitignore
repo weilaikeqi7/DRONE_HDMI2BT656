@@ -1,0 +1,31 @@
+# Keil build output
+Objects/
+Listings/
+
+# Compiler/linker intermediate files
+*.o
+*.obj
+*.d
+*.crf
+*.lnp
+*.map
+*.lst
+*.axf
+*.hex
+*.bin
+*.elf
+*.htm
+
+# Keil user and debug state
+*.uvguix.*
+*.uvoptx
+DebugConfig/
+JLinkLog.txt
+JLinkSettings.ini
+
+# Temporary files
+*.bak
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
