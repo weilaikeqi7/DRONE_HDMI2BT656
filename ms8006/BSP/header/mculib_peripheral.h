@@ -10,7 +10,7 @@
 ******************************************************************************/
 #ifndef __MCULIB_PERIPHERAL_H
 #define __MCULIB_PERIPHERAL_H
-#include "mculib_common.h"
+#include "mculib_typedef.h"
 
 VOID mculib_led_init(VOID);
 #define LED_IN(x)
@@ -22,4 +22,3 @@ VOID mculib_video_oe_after_oled_init(VOID);
 VOID mculib_9601A_chip_reset(VOID);
 
 #endif
-

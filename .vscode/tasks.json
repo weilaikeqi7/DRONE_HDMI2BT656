@@ -1,0 +1,44 @@
+{
+  "version": "2.0.0",
+  "options": {
+    "cwd": "${workspaceFolder}"
+  },
+  "tasks": [
+    {
+      "label": "GCC 配置",
+      "type": "process",
+      "command": "cmake",
+      "args": ["-S", ".", "-B", "build", "-G", "Ninja"],
+      "problemMatcher": []
+    },
+    {
+      "label": "GCC 编译固件",
+      "type": "process",
+      "command": "cmake",
+      "args": ["--build", "build"],
+      "problemMatcher": "$gcc",
+      "dependsOn": "GCC 配置",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "GCC 清理",
+      "type": "process",
+      "command": "cmake",
+      "args": ["--build", "build", "--target", "clean"],
+      "problemMatcher": [],
+      "dependsOn": "GCC 配置"
+    },
+    {
+      "label": "GCC 清理并重新编译",
+      "type": "process",
+      "command": "cmake",
+      "args": ["--build", "build", "--clean-first"],
+      "problemMatcher": "$gcc",
+      "dependsOn": "GCC 配置",
+      "group": "build"
+    }
+  ]
+}

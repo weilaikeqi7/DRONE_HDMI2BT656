@@ -8,7 +8,7 @@
 *
 * Copyright (c) 2018, MacroSilicon Technology Co.,Ltd.   
 ******************************************************************************/
-#include "..\header\mculib_common.h"
+#include "mculib_common.h"
 
 // chip reset port.
 #define MS7210_RESET_PORT     		(GPIOD) // config by user

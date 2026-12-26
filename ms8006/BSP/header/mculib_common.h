@@ -16,16 +16,16 @@
 
 #include "HW32l003_hal_conf.h"
 #include "HW32l003_hal.h"
-#include "..\header\mculib_config.h"
-#include "..\header\mculib_typedef.h"
-#include "..\header\mculib_gpio.h"
-#include "..\header\mculib_timer.h"
-#include "..\header\mculib_iap.h"
+#include "mculib_config.h"
+#include "mculib_typedef.h"
+#include "mculib_gpio.h"
+#include "mculib_timer.h"
+#include "mculib_iap.h"
 #include "mculib_spi.h"
 
 //application layer header file
-#include "..\header\mculib_i2c.h"
-#include "..\header\mculib_peripheral.h"
+#include "mculib_i2c.h"
+#include "mculib_peripheral.h"
 
 #define LOG(X)
 #define LOG1(X, Y)

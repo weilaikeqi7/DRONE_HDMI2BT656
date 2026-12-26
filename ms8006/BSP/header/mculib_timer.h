@@ -11,6 +11,8 @@
 #ifndef __MCULIB_TIMER_H
 #define __MCULIB_TIMER_H
 
+#include "mculib_typedef.h"
+
 //Suggested timer base
 #define TIMER_BASE_10MS     (10)
 #define TIMER_BASE_100MS    (100)
@@ -30,10 +32,9 @@ VOID mculib_delay_us(UINT8 u8_us);
 VOID mculib_delay_ms(UINT8 u8_ms);
 
 
-extern UINT16 g_u16_sys_timer;
+extern volatile UINT16 g_u16_sys_timer;
 extern UINT16 g_u16_key_timer;
 extern UINT16 g_u16_mis_timer;
 extern UINT16 g_u16_osd_timer;
 
 #endif //endif use timer module
-

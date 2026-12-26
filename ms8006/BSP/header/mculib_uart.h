@@ -11,6 +11,8 @@
 #ifndef _MCULIB_UART_H
 #define _MCULIB_UART_H
 
+#include "mculib_typedef.h"
+
 VOID mculib_uart_init(UINT32 u32_baud_rate);
 
 #if 0
@@ -35,4 +37,3 @@ VOID mculib_uart_log2(UINT8 *u8_string, UINT16 u16_dec);
 #define LOG2(X, Y)
 
 #endif
-

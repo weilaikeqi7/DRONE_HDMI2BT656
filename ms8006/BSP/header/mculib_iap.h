@@ -11,6 +11,8 @@
 #ifndef __MCULIB_IAP_H
 #define __MCULIB_IAP_H
 
+#include "mculib_typedef.h"
+
 void load_user_param(void);
 void save_user_param(void) ;
 

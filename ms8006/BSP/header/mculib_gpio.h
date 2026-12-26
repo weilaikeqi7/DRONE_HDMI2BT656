@@ -11,6 +11,9 @@
 #ifndef __MCULIB_GPIO_H
 #define __MCULIB_GPIO_H
 
+#include "HW32l003_hal.h"
+#include "mculib_typedef.h"
+
 #if 0
 typedef enum
 {
@@ -129,4 +132,3 @@ sbit P4_7       = P4^7;
 #endif
 
 #endif
-

@@ -1,0 +1,14 @@
+CompileFlags:
+  CompilationDatabase: build
+
+# The SDK includes these common declarations in the C files before the driver headers.
+---
+If:
+  PathMatch: ms7200_sdk/(misc/ms7200_(mpi|drv_misc)|dvout/ms7200_drv_dvout|hdmi_rx/ms7200_drv_hdmi_rx)[.]h
+CompileFlags:
+  Add: [-include, ms7200_comm.h]
+---
+If:
+  PathMatch: sdklib/ms1824_timing_table[.]h
+CompileFlags:
+  Add: [-include, ms1824_typedef.h]

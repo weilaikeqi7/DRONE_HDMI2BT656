@@ -8,7 +8,7 @@
 *
 * Copyright (c) 2018, MacroSilicon Technology Co.,Ltd.   
 ******************************************************************************/
-#include "..\header\mculib_common.h"
+#include "mculib_common.h"
 
 
 VOID mculib_clock_init(VOID)

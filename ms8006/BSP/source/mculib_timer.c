@@ -8,10 +8,10 @@
 *
 * Copyright (c) 2018, MacroSilicon Technology Co.,Ltd.   
 ******************************************************************************/
-#include "..\header\mculib_common.h"
+#include "mculib_common.h"
 
-// modify by user
-UINT16 g_u16_sys_timer;
+// TIM11 updates this counter while main polls it.
+volatile UINT16 g_u16_sys_timer;
 UINT16 g_u16_key_timer;
 UINT16 g_u16_mis_timer;
 UINT16 g_u16_osd_timer;
@@ -94,4 +94,3 @@ VOID mculib_delay_ms(UINT8 u8_ms)
     }
     while (u8_ms);
 }
-

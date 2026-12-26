@@ -1,7 +1,8 @@
 #ifndef _MCULIB_SPI_h
 #define _MCULIB_SPI_h
 
-#include "mculib_common.h"
+#include "HW32l003_hal.h"
+#include "mculib_typedef.h"
 
 #define SCK_PORT     (GPIOC)
 #define MOSI_PORT 	 (GPIOC)

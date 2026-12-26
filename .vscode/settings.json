@@ -1,0 +1,7 @@
+{
+  "clangd.arguments": ["--query-driver=**/arm-none-eabi-gcc.exe,**/arm-none-eabi-gcc"],
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "cmake.generator": "Ninja",
+  "cmake.buildDirectory": "${workspaceFolder}/build",
+  "cmake.configureOnOpen": false
+}

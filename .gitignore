@@ -1,3 +1,8 @@
+# CMake, Ninja and clangd
+/build/
+/.cache/clangd/
+/compile_commands.json
+
 # Keil build output
 Objects/
 Listings/
